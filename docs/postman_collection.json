@@ -1,0 +1,440 @@
+{
+  "info": {
+    "name": "Nifty 100 Financial Intelligence API",
+    "description": "RESTful API for Nifty 100 financial analytics",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "health"
+            ]
+          ]
+        },
+        "description": "Basic health check endpoint."
+      },
+      "response": []
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "health"
+            ]
+          ]
+        },
+        "description": "Comprehensive health check endpoint."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Companies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies"
+            ]
+          ]
+        },
+        "description": "Get all companies with optional filters."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}"
+            ]
+          ]
+        },
+        "description": "Get company details by ticker."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Pl",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "pl"
+            ]
+          ]
+        },
+        "description": "Get Profit & Loss statement for a company."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Bs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "bs"
+            ]
+          ]
+        },
+        "description": "Get Balance Sheet for a company."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Cashflow",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "cashflow"
+            ]
+          ]
+        },
+        "description": "Get Cash Flow statement for a company."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Ratios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "ratios"
+            ]
+          ]
+        },
+        "description": "Get financial ratios for a company."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Tearsheet",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "tearsheet"
+            ]
+          ]
+        },
+        "description": "Get PDF tearsheet for a company."
+      },
+      "response": []
+    },
+    {
+      "name": "Screen Companies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "screener"
+            ]
+          ]
+        },
+        "description": "Screen companies based on financial criteria."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Sectors",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "sectors"
+            ]
+          ]
+        },
+        "description": "Get all sectors with summary statistics."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Sector Companies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "sectors",
+              "{sector}",
+              "companies"
+            ]
+          ]
+        },
+        "description": "Get all companies in a specific sector."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Peer Group",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "peers",
+              "{group_name}"
+            ]
+          ]
+        },
+        "description": "Get all companies in a peer group with percentile ranks."
+      },
+      "response": []
+    },
+    {
+      "name": "Compare With Peers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "peers",
+              "compare"
+            ]
+          ]
+        },
+        "description": "Compare company with its peer group."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Market Cap History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "market-cap",
+              "{ticker}"
+            ]
+          ]
+        },
+        "description": "Get historical market cap valuation metrics (P/E, P/B, EV/EBITDA, Dividend Yield)."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Portfolio Stats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "portfolio",
+              "stats"
+            ]
+          ]
+        },
+        "description": "Get portfolio percentile statistics (P10, P25, P50, P75, P90, Mean, Std) for 10 core KPIs."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Documents",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              "api",
+              "v1",
+              "companies",
+              "{ticker}",
+              "documents"
+            ]
+          ]
+        },
+        "description": "Get document URLs for a company with validity check."
+      },
+      "response": []
+    },
+    {
+      "name": "Root",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000{{path}}",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            [
+              ""
+            ]
+          ]
+        },
+        "description": "Root endpoint with API information."
+      },
+      "response": []
+    }
+  ]
+}

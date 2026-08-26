@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+data/processed/
+output/
+reports/
+**/.ipynb_checkpoints/
+*.html
+
+# Backups and submission packages
+backup/
+FINAL_REPORT_ENGINE_BACKUP/
+FINAL_REPORT_FIX_BACKUP/
+FINAL_SUBMISSION_DEMO_VIDEO/
+FINAL_SUBMISSION_DOCUMENTATION/
+FINAL_SUBMISSION_PPT/
+FINAL_SUBMISSION_SOURCE_CODE/
+Mutual Fund/
+Mutual Fund AnaLyzer/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

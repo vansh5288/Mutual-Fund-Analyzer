@@ -1,8 +1,0 @@
-Data Quality Summary
-
-1. Successfully loaded all 10 provided datasets.
-2. Downloaded live NAV data for 5 mutual fund schemes.
-3. Checked dataset shapes, columns and datatypes.
-4. Missing values reviewed.
-5. AMFI codes validated against NAV history.
-6. Data ingestion completed successfully.

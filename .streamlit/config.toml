@@ -1,0 +1,6 @@
+[browser]
+serverAddress = 'localhost'
+serverPort = 8501
+[theme]
+base = 'light'
+developmentMode = false
